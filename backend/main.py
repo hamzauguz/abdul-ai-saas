@@ -13,7 +13,7 @@ GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 DEFAULT_MODEL = "llama-3.3-70b-versatile"
 
-app = FastAPI(title="AI SaaS API", version="0.1.0")
+app = FastAPI(title="Abdul AI API", version="0.1.0")
 
 app.add_middleware(
     CORSMiddleware,
